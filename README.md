@@ -70,7 +70,3 @@ O conjunto de dados contém as seguintes colunas:
 
 - Certifique-se de que o arquivo de dados está no formato correto e possui todas as colunas especificadas no esquema.
 - O script foi originalmente desenvolvido no Google Colab, mas pode ser adaptado para execução local.
-
-## 📧 Contato
-
-Para dúvidas ou sugestões, entre em contato com o autor do projeto.
